@@ -1,4 +1,4 @@
-If you would like to fetch global statistics about gamemodes (e.g, Bedwars' unique players) you would need to use the `Game` object.
+If you were to fetch global statistics about gamemodes (e.g, Bedwars' unique players) you would need to use the `Game` object.
 
 To get one, you can use two methods:
 1. (Recommended) Instantiate it directly: `new Game("BED");`
