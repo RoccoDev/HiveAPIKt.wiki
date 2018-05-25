@@ -20,15 +20,15 @@ For example, if you were to fetch how many developers are currently in the team,
 
 Java
 ```java
-Server s = new Server();
-Map<Integer, String[]> staff = s.getStaffMembers();
-String[] developers = staff.get(StaffIndex.DEVELOPER.getIndex());
-System.out.println(developers.length);
+Server s = new Server(); // Fetch global stats
+Map<Integer, String[]> staff = s.getStaffMembers(); // Get the staff members
+String[] developers = staff.get(StaffIndex.DEVELOPER.getIndex()); // Get only the developers
+System.out.println(developers.length); // Print the size of the array
 ```
 Kotlin
 ```kotlin
-val s = Server()
-val staff = s.staffMembers
-val developers = staff[StaffIndex.DEVELOPER.index]
-println(developers?.size)
+val s = Server() // Fetch global stats
+val staff = s.staffMembers // Get the staff members
+val developers = staff[StaffIndex.DEVELOPER.index] // Get only the developers
+println(developers?.size) // Print the size of the array
 ```
